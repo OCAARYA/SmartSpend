@@ -1,0 +1,207 @@
+<resources>
+    <string name="app_name">SmartSpend</string>
+    <string name="brand_tagline">Your friendly money buddy!</string>
+    <string name="cd_mascot">SmartSpend mascot hugging a golden coin</string>
+    <string name="splash_tap_continue">Tap to continue</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_step_count">%1$d of %2$d</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_back">Back</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Let\'s Get Started</string>
+    <string name="onboarding_story1_badge">Your money buddy</string>
+    <string name="onboarding_story1_kicker">01 · Meet SmartSpend</string>
+    <string name="onboarding_story1_title">Managing money\ncan be easier!</string>
+    <string name="onboarding_story1_desc">Track your income and daily expenses with ease.</string>
+    <string name="onboarding_story2_kicker">02 · Track Spending</string>
+    <string name="onboarding_story2_title">Know where your\nmoney goes.</string>
+    <string name="onboarding_story2_desc">Log daily income and expenses to see where your money goes.</string>
+    <string name="onboarding_story3_kicker">03 · Plan Budgets</string>
+    <string name="onboarding_story3_title">Make every\nallowance count.</string>
+    <string name="onboarding_story3_desc">Set monthly category limits and monitor your progress.</string>
+    <string name="onboarding_story4_kicker">04 · Spend Smarter</string>
+    <string name="onboarding_story4_title">Know what you can\nspend each day.</string>
+    <string name="onboarding_story4_desc">Calculate your daily spending limit from your balance and remaining days.</string>
+
+    <!-- Welcome & Auth -->
+    <string name="welcome_headline">Budget smarter\nevery day.</string>
+    <string name="welcome_subtitle">Log in or create an account to get started.</string>
+    <string name="welcome_footer">Synced with your SmartSpend account</string>
+
+    <string name="login_badge">Sign In</string>
+    <string name="login_title">Welcome back!</string>
+    <string name="login_subtitle">Log in to your account</string>
+    <string name="register_badge">Sign Up</string>
+    <string name="register_title">Create your account</string>
+    <string name="register_subtitle">Start tracking your finances</string>
+
+    <string name="label_name">Full Name</string>
+    <string name="label_email">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="label_confirm_password">Confirm Password</string>
+
+    <string name="hint_name">Enter your full name</string>
+    <string name="hint_email">example@gmail.com</string>
+    <string name="hint_password">Minimum 6 characters</string>
+    <string name="hint_confirm_password">Re-enter password</string>
+
+    <string name="btn_login">Log In</string>
+    <string name="btn_register">Create Account</string>
+    <string name="btn_create_account">Create Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="to_register">New to SmartSpend? Create Account</string>
+    <string name="to_login">Already have an account? Log In</string>
+
+    <string name="forgot_title">Reset Password</string>
+    <string name="forgot_desc">Enter your account email to receive a password reset link.</string>
+    <string name="forgot_send">Send Reset Link</string>
+    <string name="forgot_back">Back to Log In</string>
+
+    <string name="err_name_required">Name is required.</string>
+    <string name="err_email_required">Email is required.</string>
+    <string name="err_email_invalid">Enter a valid email address.</string>
+    <string name="err_password_required">Password is required.</string>
+    <string name="err_password_short">Password must be at least 6 characters.</string>
+    <string name="err_password_mismatch">Passwords do not match.</string>
+    <string name="err_login_failed">Incorrect email or password.</string>
+    <string name="err_register_failed">Sign up failed: %1$s</string>
+
+    <string name="reset_sent">Password reset link sent to your email.</string>
+    <string name="err_reset_failed">Could not send reset email: %1$s</string>
+
+    <!-- Floating Bottom Nav -->
+    <string name="nav_home">Home</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_budget">Budget</string>
+    <string name="nav_daily">Daily</string>
+    <string name="nav_analytics">Analytics</string>
+
+    <!-- Dashboard & Notifications -->
+    <string name="dashboard_greeting_sub">Welcome back</string>
+    <string name="dashboard_greeting_morning">Good morning</string>
+    <string name="dashboard_greeting_afternoon">Good afternoon</string>
+    <string name="dashboard_greeting_evening">Good evening</string>
+    <string name="dashboard_greeting_name">Hi, %1$s!</string>
+    <string name="dashboard_greeting_neutral">Hi there!</string>
+    <string name="dashboard_available_balance">Available Balance</string>
+    <string name="dashboard_total_income">Total Income</string>
+    <string name="dashboard_total_expenses">Total Expenses</string>
+    <string name="dashboard_safe_spend_title">Safe-to-Spend Today</string>
+    <string name="dashboard_per_day">per day</string>
+    <string name="dashboard_setup">Setup</string>
+    <string name="dashboard_safe_spend_setup_hint">Tap to set daily limit</string>
+    <string name="dashboard_budget_title">Monthly Budget</string>
+    <string name="dashboard_budget_none">No budgets set</string>
+    <string name="dashboard_recent_title">Recent Transactions</string>
+    <string name="dashboard_quick_add">Quick Add</string>
+    <string name="dashboard_see_all">See All</string>
+    <string name="dashboard_empty_title">No transactions yet</string>
+    <string name="dashboard_empty_sub">Tap Add to record a transaction.</string>
+    <string name="cd_notifications">Open notifications</string>
+    <string name="cd_account_menu">Account options</string>
+
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_read_all">Read all</string>
+    <string name="notifications_empty_title">All caught up</string>
+    <string name="notifications_empty_sub">Budget and Safe-to-Spend alerts appear here.</string>
+
+    <!-- Add / Edit Transaction -->
+    <string name="tx_add_title">Add Transaction</string>
+    <string name="tx_add_subtitle">Record income or expense</string>
+    <string name="tx_edit_title">Edit Transaction</string>
+    <string name="tx_edit_subtitle">Update transaction details</string>
+    <string name="tx_expense">Expense</string>
+    <string name="tx_income">Income</string>
+    <string name="tx_amount_label">Amount (Rp)</string>
+    <string name="tx_category_label">Category</string>
+    <string name="tx_date_label">Date</string>
+    <string name="tx_note_label">Note</string>
+    <string name="tx_note_hint_expense">e.g., Lunch</string>
+    <string name="tx_note_hint_income">e.g., Monthly allowance</string>
+    <string name="tx_priority_section">Priority &amp; Essentials</string>
+    <string name="tx_can_wait">Can wait</string>
+    <string name="tx_essential">Essential</string>
+    <string name="tx_paid_reserved">Deduct from reserved essentials</string>
+    <string name="tx_save">Save Transaction</string>
+    <string name="tx_save_changes">Save Changes</string>
+    <string name="tx_delete">Delete Transaction</string>
+    <string name="tx_saved_title">Transaction Saved</string>
+    <string name="tx_add_another">Add Another</string>
+    <string name="tx_back_dashboard">Back to Home</string>
+
+    <!-- Transaction History & Detail Sheet -->
+    <string name="history_title">Transaction History</string>
+    <string name="history_count_one">1 transaction</string>
+    <string name="history_count_many">%1$d transactions</string>
+    <string name="history_search_hint">Search notes or categories…</string>
+    <string name="history_filter_all">All</string>
+    <string name="history_filter_expense">Expense</string>
+    <string name="history_filter_income">Income</string>
+    <string name="history_empty_title">No matching transactions</string>
+    <string name="history_empty_sub">Try adjusting your filters.</string>
+    <string name="history_detail_title">Transaction Details</string>
+    <string name="history_detail_edit">Edit</string>
+    <string name="history_detail_delete">Delete</string>
+    <string name="history_detail_no_note">No note</string>
+
+    <!-- Budget Plan -->
+    <string name="budget_title">Monthly Budget</string>
+    <string name="budget_subtitle">%1$s</string>
+    <string name="budget_add_short">Add</string>
+    <string name="budget_monthly_remaining">Monthly Remaining</string>
+    <string name="budget_status_on_track">On Track</string>
+    <string name="budget_status_near_limit">Near Limit</string>
+    <string name="budget_status_over_limit">Over Limit</string>
+    <string name="budget_status_empty">No Budgets</string>
+    <string name="budget_section_title">Category Budgets</string>
+    <string name="budget_empty_title">No budgets set</string>
+    <string name="budget_empty_sub">Tap Add to set a monthly limit.</string>
+    <string name="budget_sheet_add">Add Budget</string>
+    <string name="budget_sheet_edit">Edit Budget</string>
+    <string name="budget_limit_label">Monthly Limit (Rp)</string>
+    <string name="budget_save">Save Budget</string>
+    <string name="budget_cancel">Cancel</string>
+
+    <!-- Safe-to-Spend -->
+    <string name="safe_title">Safe-to-Spend</string>
+    <string name="safe_subtitle">Daily Spending Limit</string>
+    <string name="safe_daily_label">Daily Spending Limit</string>
+    <string name="safe_formula_title">Formula</string>
+    <string name="safe_formula_body">(Available Balance - Reserved Expenses) / Remaining Days</string>
+    <string name="safe_adjust_title">Settings</string>
+    <string name="safe_balance_label">Available Balance (Rp)</string>
+    <string name="safe_reserved_label">Reserved Essential Expenses (Rp)</string>
+    <string name="safe_reserved_hint">Bills, essentials, or emergency reserve</string>
+    <string name="safe_days_label">Days Until Next Allowance</string>
+    <string name="safe_simulator_title">Spending Simulator</string>
+    <string name="safe_save_settings">Save Settings</string>
+    <string name="safe_tight_warning">Tight budget: below Rp20.000/day. Prioritize essentials.</string>
+
+    <!-- Analytics -->
+    <string name="analytics_title">Analytics</string>
+    <string name="analytics_subtitle">%1$s</string>
+    <string name="analytics_income">Income</string>
+    <string name="analytics_expenses">Expenses</string>
+    <string name="analytics_by_category">Spending by Category</string>
+    <string name="analytics_7day_trend">7-Day Spending Trend</string>
+    <string name="analytics_budget_util">Budget Utilization</string>
+    <string name="analytics_top_category">Top Spending Category</string>
+    <string name="analytics_potential_savings">Potential Savings</string>
+
+    <!-- Profile & Settings -->
+    <string name="profile_title">Profile &amp; Settings</string>
+    <string name="profile_subtitle">Account &amp; preferences</string>
+    <string name="profile_account_badge">SmartSpend Account</string>
+    <string name="profile_theme_title">Theme</string>
+    <string name="profile_theme_sub">Light or Dark appearance</string>
+    <string name="profile_light_mode">Light Mode</string>
+    <string name="profile_dark_mode">Dark Mode</string>
+    <string name="profile_history_title">Transaction History</string>
+    <string name="profile_history_sub">View, search, and edit transactions</string>
+    <string name="profile_relaunch_title">Relaunch Splash Screen</string>
+    <string name="profile_relaunch_sub">Preview launch animation and routing</string>
+    <string name="profile_reset_title">Reset Onboarding</string>
+    <string name="profile_reset_sub">Sign out and replay intro screens</string>
+    <string name="profile_logout">Log Out</string>
+</resources>

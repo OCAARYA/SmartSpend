@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas"
+    android:clickable="true"
+    android:fitsSystemWindows="true"
+    android:focusable="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:gravity="center_horizontal"
+        android:orientation="vertical"
+        android:paddingStart="32dp"
+        android:paddingTop="40dp"
+        android:paddingEnd="32dp"
+        android:paddingBottom="40dp">
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <!-- Center Brand Stage -->
+        <FrameLayout
+            android:layout_width="240dp"
+            android:layout_height="220dp"
+            android:clipChildren="false"
+            android:clipToPadding="false">
+
+            <!-- Soft Mint & Gold Ambient Halo -->
+            <View
+                android:id="@+id/viewSplashHalo"
+                android:layout_width="224dp"
+                android:layout_height="224dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:background="@drawable/bg_splash_halo" />
+
+            <!-- Golden 4-point Sparkles -->
+            <ImageView
+                android:id="@+id/sparkle1"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:layout_gravity="top|end"
+                android:layout_marginTop="8dp"
+                android:layout_marginEnd="16dp"
+                android:alpha="0"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_sparkle_star" />
+
+            <ImageView
+                android:id="@+id/sparkle2"
+                android:layout_width="16dp"
+                android:layout_height="16dp"
+                android:layout_gravity="top|start"
+                android:layout_marginStart="12dp"
+                android:layout_marginTop="34dp"
+                android:alpha="0"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_sparkle_star" />
+
+            <ImageView
+                android:id="@+id/sparkle3"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="bottom|start"
+                android:layout_marginStart="18dp"
+                android:layout_marginBottom="26dp"
+                android:alpha="0"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_sparkle_star" />
+
+            <ImageView
+                android:id="@+id/sparkle4"
+                android:layout_width="14dp"
+                android:layout_height="14dp"
+                android:layout_gravity="bottom|end"
+                android:layout_marginEnd="12dp"
+                android:layout_marginBottom="36dp"
+                android:alpha="0"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_sparkle_star" />
+
+            <!-- Official Mascot Container with Coin Shine Overlay -->
+            <FrameLayout
+                android:id="@+id/mascotStage"
+                android:layout_width="184dp"
+                android:layout_height="184dp"
+                android:layout_gravity="center"
+                android:alpha="0"
+                android:background="@drawable/bg_oval_mask"
+                android:clipChildren="true">
+
+                <ImageView
+                    android:id="@+id/ivSplashMascot"
+                    android:layout_width="176dp"
+                    android:layout_height="176dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/cd_mascot"
+                    android:scaleType="fitCenter"
+                    android:src="@drawable/smartspend_mascot" />
+
+                <View
+                    android:id="@+id/viewCoinShine"
+                    android:layout_width="52dp"
+                    android:layout_height="220dp"
+                    android:layout_gravity="center_vertical|start"
+                    android:alpha="0"
+                    android:background="@drawable/bg_coin_shine"
+                    android:rotation="25" />
+            </FrameLayout>
+        </FrameLayout>
+
+        <!-- Wordmark & Tagline -->
+        <LinearLayout
+            android:id="@+id/layoutSplashText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:alpha="0"
+            android:gravity="center_horizontal"
+            android:orientation="vertical"
+            android:translationY="12dp">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    android:letterSpacing="-0.02"
+                    android:text="Smart"
+                    android:textColor="@color/text_primary"
+                    android:textSize="28sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    android:letterSpacing="-0.02"
+                    android:text="Spend"
+                    android:textColor="@color/brand_mint"
+                    android:textSize="28sp" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/plus_jakarta_sans_medium"
+                app:fontFamily="@font/plus_jakarta_sans_medium"
+                android:text="@string/brand_tagline"
+                android:textColor="@color/text_secondary"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1.15" />
+
+        <!-- Bottom Indicator Dots & Tap Hint -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <View
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:background="@drawable/bg_dot_mint" />
+
+            <View
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/bg_dot_mint" />
+
+            <View
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/bg_dot_gold" />
+
+            <View
+                android:layout_width="7dp"
+                android:layout_height="7dp"
+                android:layout_marginStart="7dp"
+                android:background="@drawable/bg_dot_muted" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:fontFamily="@font/plus_jakarta_sans_medium"
+            app:fontFamily="@font/plus_jakarta_sans_medium"
+            android:text="@string/splash_tap_continue"
+            android:textColor="@color/text_muted"
+            android:textSize="11sp" />
+    </LinearLayout>
+</FrameLayout>

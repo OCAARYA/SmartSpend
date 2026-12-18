@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Official SmartSpend Brand Palette -->
+    <color name="brand_mint">#10B981</color>
+    <color name="brand_mint_deep">#059669</color>
+    <color name="brand_mint_soft">#A7F3D0</color>
+    <color name="brand_teal">#0D5C53</color>
+    <color name="brand_teal_mid">#0F766E</color>
+    <color name="brand_cream">#FAFBF7</color>
+    <color name="brand_gold">#FFB800</color>
+    <color name="brand_gold_dark">#D97706</color>
+    <color name="brand_gold_soft">#FFE58F</color>
+    <color name="brand_midnight">#0D1321</color>
+    <color name="brand_midnight_elevated">#131D2E</color>
+    <color name="brand_sky">#38BDF8</color>
+    <color name="brand_sky_dark">#0284C7</color>
+    <color name="brand_coral">#FB7185</color>
+    <color name="brand_coral_soft">#FECDD3</color>
+    <color name="brand_slate">#64748B</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Semantic Surface & Text Tokens (Light Mode) -->
+    <color name="bg_canvas">#FAFBF7</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_surface_subtle">#F3F5EE</color>
+    <color name="bg_header_overlay">#EBFAFBF7</color>
+
+    <color name="text_primary">#0D5C53</color>
+    <color name="text_secondary">#B30D5C53</color>
+    <color name="text_muted">#8C0D5C53</color>
+    <color name="text_hint">#660D5C53</color>
+    <color name="text_on_mint">#0D5C53</color>
+    <color name="text_on_coral">#FFFFFF</color>
+
+    <color name="stroke_hairline">#1A0D5C53</color>
+    <color name="stroke_input">#260D5C53</color>
+    <color name="divider_subtle">#120D5C53</color>
+    <color name="track_subtle">#140D5C53</color>
+
+    <!-- Floating Bottom Navigation (Light Mode) -->
+    <color name="bottom_nav_bg">#0D5C53</color>
+    <color name="bottom_nav_border">#260D5C53</color>
+    <color name="bottom_nav_inactive">#BFFFFFFF</color>
+
+    <!-- Semantic Status & Tints -->
+    <color name="status_success">#10B981</color>
+    <color name="status_warning">#FFB800</color>
+    <color name="status_danger">#FB7185</color>
+    <color name="warning_banner_text">#92400E</color>
+
+    <color name="mint_tint_bg">#1F10B981</color>
+    <color name="gold_tint_bg">#26FFB800</color>
+    <color name="sky_tint_bg">#2638BDF8</color>
+    <color name="coral_tint_bg">#1FFB7185</color>
+    <color name="teal_tint_bg">#140D5C53</color>
+
+    <!-- Category Icon Tints (Light Mode) -->
+    <color name="cat_food_bg">#FFFBEB</color>
+    <color name="cat_food_fg">#B45309</color>
+    <color name="cat_transport_bg">#F0F9FF</color>
+    <color name="cat_transport_fg">#0369A1</color>
+    <color name="cat_entertainment_bg">#FFF1F2</color>
+    <color name="cat_entertainment_fg">#BE123C</color>
+    <color name="cat_academic_bg">#F0FDFA</color>
+    <color name="cat_academic_fg">#0D5C53</color>
+    <color name="cat_internet_bg">#ECFDF5</color>
+    <color name="cat_internet_fg">#047857</color>
+    <color name="cat_allowance_bg">#ECFDF5</color>
+    <color name="cat_allowance_fg">#047857</color>
+    <color name="cat_parttime_bg">#F0F9FF</color>
+    <color name="cat_parttime_fg">#0369A1</color>
+    <color name="cat_scholarship_bg">#FFFBEB</color>
+    <color name="cat_scholarship_fg">#B45309</color>
+    <color name="cat_other_bg">#F1F5F9</color>
+    <color name="cat_other_fg">#334155</color>
+</resources>

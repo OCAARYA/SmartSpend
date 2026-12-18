@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="categories">
+        <item>Food</item>
+        <item>Transport</item>
+        <item>Entertainment</item>
+        <item>Academic</item>
+        <item>Internet</item>
+        <item>Other</item>
+    </string-array>
+    <string-array name="income_categories">
+        <item>Allowance</item>
+        <item>Part-time</item>
+        <item>Scholarship</item>
+        <item>Other</item>
+    </string-array>
+</resources>

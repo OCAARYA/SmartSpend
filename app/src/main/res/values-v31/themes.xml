@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartSpend.Splash" parent="Theme.SmartSpend">
+        <item name="android:windowBackground">@color/bg_canvas</item>
+        <item name="android:windowSplashScreenBackground">@color/bg_canvas</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_system_icon</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

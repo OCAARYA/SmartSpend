@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Semantic Surface & Text Tokens (Dark Mode) -->
+    <color name="bg_canvas">#0D1321</color>
+    <color name="bg_surface">#131D2E</color>
+    <color name="bg_surface_subtle">#0F172A</color>
+    <color name="bg_header_overlay">#EB0D1321</color>
+
+    <color name="text_primary">#F1F5F4</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_hint">#64748B</color>
+    <color name="text_on_mint">#0D1321</color>
+    <color name="text_on_coral">#FFFFFF</color>
+
+    <color name="stroke_hairline">#1AFFFFFF</color>
+    <color name="stroke_input">#26FFFFFF</color>
+    <color name="divider_subtle">#14FFFFFF</color>
+    <color name="track_subtle">#1AFFFFFF</color>
+
+    <!-- Floating Bottom Navigation (Dark Mode) -->
+    <color name="bottom_nav_bg">#131D2E</color>
+    <color name="bottom_nav_border">#1AFFFFFF</color>
+    <color name="bottom_nav_inactive">#BFFFFFFF</color>
+
+    <!-- Semantic Status & Tints -->
+    <color name="warning_banner_text">#FDE68A</color>
+
+    <color name="teal_tint_bg">#2610B981</color>
+
+    <!-- Category Icon Tints (Dark Mode) -->
+    <color name="cat_food_bg">#26F59E0B</color>
+    <color name="cat_food_fg">#FCD34D</color>
+    <color name="cat_transport_bg">#260EA5E9</color>
+    <color name="cat_transport_fg">#7DD3FC</color>
+    <color name="cat_entertainment_bg">#26F43F5E</color>
+    <color name="cat_entertainment_fg">#FDA4AF</color>
+    <color name="cat_academic_bg">#2614B8A6</color>
+    <color name="cat_academic_fg">#5EEAD4</color>
+    <color name="cat_internet_bg">#2610B981</color>
+    <color name="cat_internet_fg">#6EE7B7</color>
+    <color name="cat_allowance_bg">#2610B981</color>
+    <color name="cat_allowance_fg">#6EE7B7</color>
+    <color name="cat_parttime_bg">#260EA5E9</color>
+    <color name="cat_parttime_fg">#7DD3FC</color>
+    <color name="cat_scholarship_bg">#26F59E0B</color>
+    <color name="cat_scholarship_fg">#FCD34D</color>
+    <color name="cat_other_bg">#66334155</color>
+    <color name="cat_other_fg">#CBD5E1</color>
+</resources>

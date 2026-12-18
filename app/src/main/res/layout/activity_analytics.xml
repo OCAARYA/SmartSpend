@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_canvas"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical"
+    tools:context=".AnalyticsActivity">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="10dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/plus_jakarta_sans_extrabold"
+            android:letterSpacing="-0.02"
+            android:text="@string/analytics_title"
+            android:textColor="@color/text_primary"
+            android:textSize="20sp"
+            app:fontFamily="@font/plus_jakarta_sans_extrabold" />
+
+        <TextView
+            android:id="@+id/tvPeriod"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:textColor="@color/text_muted"
+            android:textSize="12sp"
+            tools:text="December 2026 income, spending trends &amp; budgets" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingTop="6dp"
+            android:paddingEnd="20dp"
+            android:paddingBottom="22dp">
+
+            <!-- Loading Skeleton -->
+            <LinearLayout
+                android:id="@+id/layoutAnalyticsLoading"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginEnd="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_card_surface"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <View
+                            android:layout_width="64dp"
+                            android:layout_height="12dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+
+                        <View
+                            android:layout_width="110dp"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+
+                        <View
+                            android:layout_width="70dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:layout_weight="1"
+                        android:background="@drawable/bg_card_surface"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <View
+                            android:layout_width="64dp"
+                            android:layout_height="12dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+
+                        <View
+                            android:layout_width="110dp"
+                            android:layout_height="20dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+
+                        <View
+                            android:layout_width="70dp"
+                            android:layout_height="10dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@drawable/bg_skeleton_bar" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card_surface"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <View
+                        android:layout_width="140dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="108dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card_surface"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <View
+                        android:layout_width="150dp"
+                        android:layout_height="14dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="120dp"
+                        android:layout_marginTop="14dp"
+                        android:background="@drawable/bg_skeleton_bar" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/layoutAnalyticsContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone"
+                tools:visibility="visible">
+
+            <!-- Income vs Expenses Summary -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_card_surface"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_arrow_down_left"
+                            app:tint="@color/brand_mint" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/plus_jakarta_sans_bold"
+                            android:text="@string/analytics_income"
+                            android:textColor="@color/brand_mint"
+                            android:textSize="12sp"
+                            app:fontFamily="@font/plus_jakarta_sans_bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvAnalyticsIncome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        android:fontFeatureSettings="tnum"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@color/text_primary"
+                        android:textSize="17sp"
+                        app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        tools:text="Rp2.150.000" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="This month"
+                        android:textColor="@color/text_muted"
+                        android:textSize="11sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_card_surface"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <ImageView
+                            android:layout_width="15dp"
+                            android:layout_height="15dp"
+                            android:contentDescription="@null"
+                            android:src="@drawable/ic_arrow_up_right"
+                            app:tint="@color/brand_coral" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="6dp"
+                            android:fontFamily="@font/plus_jakarta_sans_bold"
+                            android:text="@string/analytics_expenses"
+                            android:textColor="@color/brand_coral"
+                            android:textSize="12sp"
+                            app:fontFamily="@font/plus_jakarta_sans_bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvAnalyticsExpense"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        android:fontFeatureSettings="tnum"
+                        android:maxLines="1"
+                        android:text=""
+                        android:textColor="@color/text_primary"
+                        android:textSize="17sp"
+                        app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        tools:text="Rp1.250.000" />
+
+                    <TextView
+                        android:id="@+id/tvAnalyticsExpenseSub"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:fontFeatureSettings="tnum"
+                        android:text=""
+                        android:textColor="@color/text_muted"
+                        android:textSize="11sp"
+                        tools:text="58% of income" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Spending by Category Donut Chart -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    android:text="@string/analytics_by_category"
+                    android:textColor="@color/text_primary"
+                    android:textSize="14sp"
+                    app:fontFamily="@font/plus_jakarta_sans_extrabold" />
+
+                <LinearLayout
+                    android:id="@+id/layoutDonutRow"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <FrameLayout
+                        android:layout_width="116dp"
+                        android:layout_height="116dp">
+
+                        <com.example.smartspend.PieChartView
+                            android:id="@+id/pieChart"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent" />
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:gravity="center_horizontal"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/plus_jakarta_sans_semibold"
+                                android:text="Total"
+                                android:textColor="@color/text_muted"
+                                android:textSize="10sp"
+                                app:fontFamily="@font/plus_jakarta_sans_semibold" />
+
+                            <TextView
+                                android:id="@+id/tvTotal"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                                android:fontFeatureSettings="tnum"
+                                android:text=""
+                                android:textColor="@color/text_primary"
+                                android:textSize="12sp"
+                                app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                                tools:text="Rp1.3M" />
+                        </LinearLayout>
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:id="@+id/layoutLegend"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="16dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- 7-Day Spending Trend Bar Chart -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="16dp"
+                        android:layout_height="16dp"
+                        android:contentDescription="@null"
+                        android:src="@drawable/ic_trending_up"
+                        app:tint="@color/brand_mint" />
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        android:text="@string/analytics_7day_trend"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        app:fontFamily="@font/plus_jakarta_sans_extrabold" />
+
+                    <TextView
+                        android:id="@+id/tvTrendSelected"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:fontFeatureSettings="tnum"
+                        android:textColor="@color/brand_mint"
+                        android:textSize="12sp"
+                        app:fontFamily="@font/plus_jakarta_sans_bold"
+                        tools:text="Today: Rp0" />
+                </LinearLayout>
+
+                <com.example.smartspend.WeeklyBarChartView
+                    android:id="@+id/weeklyBarChart"
+                    android:layout_width="match_parent"
+                    android:layout_height="138dp"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+
+            <!-- Budget Utilization Summary -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        android:text="@string/analytics_budget_util"
+                        android:textColor="@color/text_primary"
+                        android:textSize="14sp"
+                        app:fontFamily="@font/plus_jakarta_sans_extrabold" />
+
+                    <TextView
+                        android:id="@+id/tvBudgetUtilPercent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        android:fontFeatureSettings="tnum"
+                        android:text=""
+                        android:textColor="@color/brand_mint"
+                        android:textSize="12sp"
+                        app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                        tools:text="58% of limit" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:id="@+id/layoutBudgetUtil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="vertical" />
+            </LinearLayout>
+
+            <!-- Top Spending Category -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_semibold"
+                    android:text="@string/analytics_top_category"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    app:fontFamily="@font/plus_jakarta_sans_semibold" />
+
+                <TextView
+                    android:id="@+id/tvTopCategory"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    android:fontFeatureSettings="tnum"
+                    android:text=""
+                    android:textColor="@color/text_primary"
+                    android:textSize="18sp"
+                    app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    tools:text="Food · Rp640.000" />
+            </LinearLayout>
+
+            <!-- Potential Savings (Preserved priority <= 2 logic) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:background="@drawable/bg_card_surface"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/plus_jakarta_sans_semibold"
+                    android:text="@string/analytics_potential_savings"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    app:fontFamily="@font/plus_jakarta_sans_semibold" />
+
+                <TextView
+                    android:id="@+id/tvReducible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    android:fontFeatureSettings="tnum"
+                    android:text=""
+                    android:textColor="@color/brand_mint"
+                    android:textSize="18sp"
+                    app:fontFamily="@font/plus_jakarta_sans_extrabold"
+                    tools:text="Rp250.000" />
+
+                <TextView
+                    android:id="@+id/tvReducibleInfo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:lineSpacingExtra="3dp"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    tools:text="25% of total expenses, with the highest amount in Food." />
+            </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <include layout="@layout/layout_bottom_nav" />
+</LinearLayout>

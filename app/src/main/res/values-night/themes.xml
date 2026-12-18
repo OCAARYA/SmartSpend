@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SmartSpend" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_mint</item>
+        <item name="colorOnPrimary">@color/text_on_mint</item>
+        <item name="colorPrimaryContainer">@color/mint_tint_bg</item>
+        <item name="colorOnPrimaryContainer">@color/text_primary</item>
+        <item name="colorSecondary">@color/brand_mint</item>
+        <item name="colorOnSecondary">@color/text_on_mint</item>
+        <item name="colorSurface">@color/bg_surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorSurfaceContainer">@color/bg_surface</item>
+        <item name="colorOutlineVariant">@color/stroke_hairline</item>
+        <item name="colorError">@color/brand_coral</item>
+
+        <item name="android:windowBackground">@color/bg_canvas</item>
+        <item name="android:statusBarColor">@color/bg_canvas</item>
+        <item name="android:navigationBarColor">@color/bg_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:fontFamily">@font/plus_jakarta_sans</item>
+        <item name="fontFamily">@font/plus_jakarta_sans</item>
+
+        <item name="materialButtonStyle">@style/Widget.SmartSpend.Button</item>
+        <item name="textInputStyle">@style/Widget.SmartSpend.TextInput</item>
+    </style>
+
+    <style name="Theme.SmartSpend.Splash" parent="Theme.SmartSpend">
+        <item name="android:windowBackground">@color/bg_canvas</item>
+    </style>
+</resources>
